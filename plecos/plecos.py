@@ -17,7 +17,6 @@ assert LOCAL_SCHEMA_FILE.exists(), "Can't find schema file {}".format(REMOTE_SCH
 
 # %%
 def load_serial_data_file_path(file_path):
-    file_path_obj = Path(file_path)
     assert Path(file_path_obj).exists(), "File path {} does not exist".format(file_path)
 
     assert file_path_obj.is_file()
