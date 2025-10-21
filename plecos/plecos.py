@@ -24,8 +24,6 @@ def load_serial_data_file_path(file_path):
     # file_name = file_path_obj.name
 
     if file_path_obj.suffix == '.json':
-        with open(file_path_obj) as fp:
-            json_dict = json.load(fp)
         return json_dict
 
     # TODO: Add Yaml parser
